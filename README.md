@@ -8,6 +8,10 @@ KiCad 10 design study, checked with 10.0.8.
 
 Open Left.kicad_pro, Right.kicad_pro, Port.kicad_pro or Plate.kicad_pro. Keep the surrounding directory intact for the local RPI_COMPILED footprint library. Other footprints use the standard KiCad libraries. Schematics use embedded, numbered passive pin blocks for connectivity review. Electrical pin types have yet to be assigned, so ERC cannot validate power or signal direction. The CSV files list pad assignments.
 
+## 3D models
+
+Install the KiCad 10 3D libraries (Gentoo package `sci-electronics/kicad-packages3d`). Check that `KICAD10_3DMODEL_DIR` points to the directory containing the `.3dshapes` folders. The RP2040 uses the generic QFN-56 package from KiCad. The USB-C and FFC receptacles use their connector-specific models. The Cherry MX STEP file was unavailable in the 10.0.0 library tested here.
+
 ## Shared schematics
 
 Open the schematic from either keyboard project. The root sheet holds R8, which pulls HAND high on the left and low on the right. Double-click Common to see the connectors, USB resistors and mounting holes. Open Matrix, Controller or Power from there. All four shared sheets use global labels to connect nets within each project.

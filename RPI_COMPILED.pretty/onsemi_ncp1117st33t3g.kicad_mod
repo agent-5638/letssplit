@@ -359,7 +359,7 @@
 		(uuid "027305ca-0c93-49ac-84c2-9b441e567cf3")
 	)
 	(embedded_fonts no)
-	(model "kicad-embed://onsemi_ncp1117st33t3g.step"
+	(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-223.step"
 		(offset
 			(xyz 0 0 0)
 		)

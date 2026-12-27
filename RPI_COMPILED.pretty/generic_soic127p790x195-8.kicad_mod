@@ -456,7 +456,7 @@
 		(uuid "23da284f-9535-4a32-a0c6-85ff330f0a6a")
 	)
 	(embedded_fonts no)
-	(model "kicad-embed://generic_soic127p790x195-8.step"
+	(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_5.3x5.3mm_P1.27mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

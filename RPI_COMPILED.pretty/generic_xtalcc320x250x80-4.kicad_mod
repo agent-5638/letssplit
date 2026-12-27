@@ -376,7 +376,7 @@
 		(uuid "49c64b6e-901f-4461-8313-e9ae553b3b5c")
 	)
 	(embedded_fonts no)
-	(model "kicad-embed://generic_xtalcc320x250x80-4.step"
+	(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

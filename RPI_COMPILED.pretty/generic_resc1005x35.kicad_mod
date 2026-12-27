@@ -379,7 +379,7 @@
 		(uuid "777a2462-7d98-4bac-81e7-690f5f2f008f")
 	)
 	(embedded_fonts no)
-	(model "kicad-embed://generic_resc1005x35.step"
+	(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -366,7 +366,7 @@
 		(uuid "8c77dd8b-79d9-4b15-9375-a117baa81a0f")
 	)
 	(embedded_fonts no)
-	(model "kicad-embed://generic_capc2012x125.step"
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)
