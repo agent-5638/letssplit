@@ -18,3 +18,13 @@ Each half measures 114.3 × 89.2 mm including the 13 mm strip. The main PCB is 1
 Checks/ contains error-level KiCad reports. Port has zero missing connections. Each half has 93. Single-ended design stubs that have no counterpart do not appear in that count. No signal-integrity, USB compliance, electrical or physical prototype tests have been performed. Review the project rules including 0.15 mm clearance, 0.18 mm copper-to-hole clearance and 0.25 mm via drills with your fabricator.
 
 Original grid extracted from lets_split/lets_split.kicad_pcb in https://github.com/climbalima/let-s-Split-v2 (License-V2.txt). Switch footprints replaced with standard MX plate-mount parts. Controller footprints and pin assignments adapted from Raspberry Pi Minimal R3 S1 https://datasheets.raspberrypi.com/rp2040/Minimal-KiCAD.zip (License-RPi.txt). The reference layout has been changed. Standard footprints from https://www.kicad.org/libraries/ under KiCad library terms.
+
+## Port routing review
+The USB pair runs on front copper without vias. D+ branches above the USB-C pad row and D− joins the two negative contacts below it. The two contacts per signal accommodate plug reversal. The previous D+ crossing and overlapping track are removed.
+
+| J1 contacts | D+ from J2.3 | D− from J2.4 | Difference |
+| --- | ---: | ---: | ---: |
+| A6 and A7 | 11.626 mm | 13.378 mm | 1.751 mm |
+| B6 and B7 | 10.802 mm | 10.802 mm | 0 mm |
+
+Lengths follow segment centerlines between pad centers, rounded independently. They exclude the cable and connectors. The board lacks a continuous ground reference under the pair. Review the return path, stackup and ribbon before assessing differential impedance. KiCad reports no missing Port connections or DRC errors. The full check flags two clipped J2 silkscreen elements and four footprint library lookup warnings in the checking environment.
