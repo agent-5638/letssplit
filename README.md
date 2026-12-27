@@ -10,6 +10,8 @@ Open Left.kicad_pro, Right.kicad_pro, Port.kicad_pro or Plate.kicad_pro. Keep th
 
 ## 3D models
 
+U4 on both halves uses `Models/TUSB320LAIRWBR.step`, a local approximation based on [TI drawing RWB0012A](https://www.ti.com/lit/ds/symlink/tusb320lai.pdf#page=35). The body is 1.6 mm square with 0.4 mm maximum height. The dot marks pin 1. The [CadQuery source](Models/TUSB320LAIRWBR.py) and generated U4 model use the project license (GPL-3.0-only). They use package dimensions only and contain no TI drawing or vendor CAD file. Keep the local model assignment when refreshing footprints.
+
 Install the KiCad 10 3D libraries (Gentoo package `sci-electronics/kicad-packages3d`). Check that `KICAD10_3DMODEL_DIR` points to the directory containing the `.3dshapes` folders. The RP2040 uses the generic QFN-56 package from KiCad. The USB-C and FFC receptacles use their connector-specific models. The 48 plate-mounted switches use the unmodified [KiSwitch Cherry MX Plate STEP model](https://github.com/kiswitch/kiswitch/blob/aefcf65038d48d2666ff14530d482be3c350fa6e/library/3dmodels/3d-library.3dshapes/SW_Cherry_MX_Plate.stp) under its [MIT license](Models/LICENSE-KiSwitch.txt). Keep Models beside the board files. The offset aligns the center post and seats the feet on the PCB. U2 uses a project-local STEP approximation generated from the Winbond UX drawing. Its 3 × 2 mm footprint uses 0.5 mm pitch. Keep the central strip insulated and verify the land pattern, stencil and tenting with the assembler. Keycaps are separate and are not included. Changes to the stock footprint from a library update may reset the model assignment.
 
 ## Shared schematics

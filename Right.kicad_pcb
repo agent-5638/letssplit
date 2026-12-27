@@ -9599,7 +9599,7 @@
 			(uuid "56adb484-38db-45bc-91fd-46dad13ba6ee")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_X2QFN-12_1.6x1.6mm_P0.4mm.step"
+		(model "${KIPRJMOD}/Models/TUSB320LAIRWBR.step"
 			(offset
 				(xyz 0 0 0)
 			)

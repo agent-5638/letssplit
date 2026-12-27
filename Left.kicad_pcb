@@ -18347,7 +18347,7 @@
 			(uuid "d28c7ab2-d45a-4824-8103-da3b118088e6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_X2QFN-12_1.6x1.6mm_P0.4mm.step"
+		(model "${KIPRJMOD}/Models/TUSB320LAIRWBR.step"
 			(offset
 				(xyz 0 0 0)
 			)
