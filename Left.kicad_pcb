@@ -9695,9 +9695,9 @@
 			(uuid "9c1a3302-d094-42a0-a835-049dea6de69c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -10171,9 +10171,9 @@
 			(uuid "fb3cb7bf-e1e1-49c3-9dcc-6e76cd61d762")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -10441,9 +10441,9 @@
 			(uuid "20e2e5e6-7330-47c5-9557-8afd2d4dc889")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11028,9 +11028,9 @@
 			(uuid "dcaa6ba8-34c3-4a54-9d1b-9c067e47dd22")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11821,9 +11821,9 @@
 			(uuid "42fe8e0a-9044-4111-8a9d-fd05a7d7d51f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12194,9 +12194,9 @@
 			(uuid "10e09010-d2e5-429a-95c3-542f1f34a29e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12862,9 +12862,9 @@
 			(uuid "05cec4be-129e-47d3-839c-f876270ba335")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -13132,9 +13132,9 @@
 			(uuid "1e67cf60-23b6-45c2-ac08-97f3864f0b86")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -13877,9 +13877,9 @@
 			(uuid "8bf46682-ecdd-4cb0-9ac7-656a1f0dc607")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -14550,9 +14550,9 @@
 			(uuid "375757bf-78c2-4de3-9a50-4d5219b481f2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -14820,9 +14820,9 @@
 			(uuid "c0ed16d1-23c2-450b-878f-f7ee932f2aec")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -15090,9 +15090,9 @@
 			(uuid "09327739-9768-4807-999d-6de03cdde9ca")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -15758,9 +15758,9 @@
 			(uuid "d087c79a-47b5-4075-829b-a3df2f8d2bca")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -16139,9 +16139,9 @@
 			(uuid "20ac4cba-7ca8-4a9a-908d-bcd0b8da40cf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -16512,9 +16512,9 @@
 			(uuid "89c9dca3-cb19-4b5c-9558-7b643654a5b0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -16782,9 +16782,9 @@
 			(uuid "4ca94157-8d6b-41fc-80d3-f0a7febc4840")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -17266,9 +17266,9 @@
 			(uuid "223778f7-6139-4b55-9654-8ace8a1417cd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -17536,9 +17536,9 @@
 			(uuid "c40eba86-7748-47a9-91c6-f4bcae7fab29")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -18067,9 +18067,9 @@
 			(uuid "bd58fda5-7faf-4435-b239-debe94784f6a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -18488,9 +18488,9 @@
 			(uuid "4bd181ef-13c6-41e4-873b-25da0407aa55")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -18758,9 +18758,9 @@
 			(uuid "95349055-f5d9-44bf-bde8-42bce92a8e7b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19028,9 +19028,9 @@
 			(uuid "70ac5282-8d1b-489d-a635-9b82ec3671c7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19696,9 +19696,9 @@
 			(uuid "3877854f-20d4-4470-bff9-ea06057071f8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19966,9 +19966,9 @@
 			(uuid "57f75c87-31b2-4ecc-ab74-109011893a71")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_Plate.step"
+		(model "${KIPRJMOD}/Models/SW_Cherry_MX_Plate.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5329 -5.0729 0.0575)
 			)
 			(scale
 				(xyz 1 1 1)

@@ -10,7 +10,7 @@ Open Left.kicad_pro, Right.kicad_pro, Port.kicad_pro or Plate.kicad_pro. Keep th
 
 ## 3D models
 
-Install the KiCad 10 3D libraries (Gentoo package `sci-electronics/kicad-packages3d`). Check that `KICAD10_3DMODEL_DIR` points to the directory containing the `.3dshapes` folders. The RP2040 uses the generic QFN-56 package from KiCad. The USB-C and FFC receptacles use their connector-specific models. The Cherry MX STEP file was unavailable in the 10.0.0 library tested here.
+Install the KiCad 10 3D libraries (Gentoo package `sci-electronics/kicad-packages3d`). Check that `KICAD10_3DMODEL_DIR` points to the directory containing the `.3dshapes` folders. The RP2040 uses the generic QFN-56 package from KiCad. The USB-C and FFC receptacles use their connector-specific models. The 48 plate-mounted switches use the unmodified [KiSwitch Cherry MX Plate STEP model](https://github.com/kiswitch/kiswitch/blob/aefcf65038d48d2666ff14530d482be3c350fa6e/library/3dmodels/3d-library.3dshapes/SW_Cherry_MX_Plate.stp) under its [MIT license](Models/LICENSE-KiSwitch.txt). Keep Models beside the board files. The offset aligns the center post and seats the feet on the PCB. Keycaps are separate and are not included. Changes to the stock footprint from a library update may reset the model assignment.
 
 ## Shared schematics
 
