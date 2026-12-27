@@ -31,14 +31,19 @@ Checks/ contains error-level KiCad reports. Port has zero missing connections. E
 Original grid extracted from lets_split/lets_split.kicad_pcb in https://github.com/climbalima/let-s-Split-v2 (License-V2.txt). Switch footprints replaced with standard MX plate-mount parts. Controller footprints and pin assignments adapted from Raspberry Pi Minimal R3 S1 https://datasheets.raspberrypi.com/rp2040/Minimal-KiCAD.zip (License-RPi.txt). The reference layout has been changed. Standard footprints from https://www.kicad.org/libraries/ under KiCad library terms.
 
 ## Port routing review
-The USB pair runs on front copper without vias. D+ branches above the USB-C pad row and D− joins the two negative contacts below it. The two contacts per signal accommodate plug reversal. The previous D+ crossing and overlapping track are removed.
 
-| J1 contacts | D+ from J2.3 | D− from J2.4 | Difference |
-| --- | ---: | ---: | ---: |
-| A6 and A7 | 11.626 mm | 13.378 mm | 1.751 mm |
-| B6 and B7 | 10.802 mm | 10.802 mm | 0 mm |
+![USB-C data traces](Port-compact.svg)
 
-Lengths follow segment centerlines between pad centers, rounded independently. They exclude the cable and connectors. The board lacks a continuous ground reference under the pair. Review the return path, stackup and ribbon before assessing differential impedance. KiCad reports no missing Port connections or DRC errors. The full check flags two clipped J2 silkscreen elements and four footprint library lookup warnings in the checking environment.
+This experimental layout keeps the pair together for 8.390 mm from J2, then splits around the USB-C pads. Both data lines and VBUS stay on the front. A filled GND zone on the back provides a continuous reference under the data pair.
+
+| J1 contacts | D+ from J2.3 | D− from J2.4 |
+| --- | ---: | ---: |
+| A6 and A7 | 13.399 mm | 13.399 mm |
+| B6 and B7 | 11.092 mm | 11.092 mm |
+
+The A6–B6 bridge measures 3.477 mm and A7–B7 measures 2.307 mm. Measurements follow KiCad trace centerlines between pad centers. The unused branches differ in length. The pad shapes, connector contacts, ribbon and stackup affect the actual delays and impedance. No signal integrity simulation or hardware tests have been performed.
+
+KiCad 10.0.8 found no Port errors or unconnected items. The full check retains the previous warnings about two J2 silkscreen elements, four library lookups, two mounting-hole BOM flags and four unused pads.
 
 ## License
 
