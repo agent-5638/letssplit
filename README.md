@@ -1,5 +1,10 @@
 # Let’s Split • RP2040 • R0
-KiCad 10 design study, checked with 10.0.8. **Do not fabricate or power this revision.**
+
+> [!WARNING]
+> **Work in progress. Do not fabricate or power this revision.**
+> Each keyboard half still has 93 missing connections. USB power protection and the link between halves are unfinished.
+
+KiCad 10 design study, checked with 10.0.8.
 
 Open Left.kicad_pro, Right.kicad_pro, Port.kicad_pro or Plate.kicad_pro. Keep the surrounding directory intact for the local RPI_COMPILED footprint library. Other footprints use the standard KiCad libraries. Schematics use embedded, numbered passive pin blocks for connectivity review. Electrical pin types have yet to be assigned, so ERC cannot validate power or signal direction. The CSV files list pad assignments.
 
@@ -28,3 +33,9 @@ The USB pair runs on front copper without vias. D+ branches above the USB-C pad 
 | B6 and B7 | 10.802 mm | 10.802 mm | 0 mm |
 
 Lengths follow segment centerlines between pad centers, rounded independently. They exclude the cable and connectors. The board lacks a continuous ground reference under the pair. Review the return path, stackup and ribbon before assessing differential impedance. KiCad reports no missing Port connections or DRC errors. The full check flags two clipped J2 silkscreen elements and four footprint library lookup warnings in the checking environment.
+
+## License
+
+This project is licensed under the [GNU General Public License, version 3 only](LICENSE) (GPL-3.0-only).
+
+Third-party materials retain their original terms. See the MIT notices for [Let’s Split V2](License-V2.txt) and [Raspberry Pi](License-RPi.txt), and the [KiCad library license](https://www.kicad.org/libraries/license/).
