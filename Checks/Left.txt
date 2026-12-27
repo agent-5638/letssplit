@@ -1,5 +1,5 @@
 ** Drc report for Left.kicad_pcb **
-** Created on 2026-12-26T19:37:30 **
+** Created on 2026-12-27T03:47:26 **
 ** Report includes: Errors **
 
 ** Found 0 DRC violations **
@@ -303,7 +303,7 @@
     @(115.4000 mm, 55.4000 mm): Pad 6 [COL4] of U3 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(167.3150 mm, 62.4450 mm): Track [COL5] on F.Cu, length 19.0500 mm
+    @(167.3150 mm, 62.4450 mm): PTH pad 1 [COL5] of SW21
     @(115.8000 mm, 55.4000 mm): Pad 7 [COL5] of U3 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error

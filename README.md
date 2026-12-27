@@ -8,6 +8,12 @@ KiCad 10 design study, checked with 10.0.8.
 
 Open Left.kicad_pro, Right.kicad_pro, Port.kicad_pro or Plate.kicad_pro. Keep the surrounding directory intact for the local RPI_COMPILED footprint library. Other footprints use the standard KiCad libraries. Schematics use embedded, numbered passive pin blocks for connectivity review. Electrical pin types have yet to be assigned, so ERC cannot validate power or signal direction. The CSV files list pad assignments.
 
+## Shared schematics
+
+Open the schematic from either keyboard project. The root sheet holds R8, which pulls HAND high on the left and low on the right. Double-click Common to see the connectors, USB resistors and mounting holes. Open Matrix, Controller or Power from there. All four shared sheets use global labels to connect nets within each project.
+
+Edit shared files from one project at a time. Save and close it before opening the other half so an older copy cannot overwrite the changes. After changing shared circuitry, update both layouts separately and check the footprint links before applying changes. Keep the four shared files alongside both root sheets.
+
 ## Fit first
 Print Fit.pdf at actual size. Left and Right use the V2 switch grid normalised to exactly 19.05 mm pitch. The case outline, five mounting points, diodes and connectors are new. No stock V2 case fit is assumed. Plate.kicad_pcb is a separate 1.5 mm plate for either half. Check clip fit and inside corner radii with a sample switch before cutting. Verify spacer height, solder tail clearance, cable boots and bottom insulation separately.
 
