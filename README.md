@@ -2,7 +2,7 @@
 
 > [!WARNING]
 > **Work in progress. Do not fabricate or power this revision.**
-> Each keyboard half still has 93 missing connections. USB power protection and the link between halves are unfinished.
+> Both halves have routing for the current schematic. The protected power input and inter-half link are still missing.
 
 KiCad 10 design study, checked with 10.0.8.
 
@@ -25,12 +25,13 @@ Each half measures 114.3 × 89.2 mm including the 13 mm strip. The main PCB is 1
 
 ## Electrical draft
 - U3 RP2040, U2 W25Q128, X1 12 MHz. GP0–5 columns, GP6–9 rows. SW pin 2 to diode anode, cathode to row. GP10 hand strap high on left, low on right. GP11 reserved for serial. TP1 BOOT and TP2 RUN can be grounded via TP3 for service once completed.
-- The 24 switch-to-diode connections and buses are routed per half. Controller fanout, decoupling, crystal, QSPI, USB, power, planes, and matrix-to-MCU connections remain open. Check RP2040 exposed-pad via treatment with the board house. Revisit regulator placement, data pair return paths and protection before final routing.
+- Both halves use two copper layers with ground pours and stitching vias. The matrix connects to U3. The flash, oscillator, regulator, decoupling, test points, hand strap and host USB signals are routed. Check the RP2040 exposed-pad via treatment with the board house.
+- Host D+ and D− stay on the front layer without vias. Each line measures 28.910 mm on Left and 48.393 mm on Right, summing trace centerlines from J1 to the series resistor and from there to U3. These figures exclude the resistor itself, ribbon and Port board. Review impedance, return paths, regulator thermals and decoupling before manufacture.
 - J1 is the outer computer port on each main board. J2 faces the other half. Both use a common passive Port board. Its J1 is USB-C and J2 is an FH12. Same-side FFC with opposing bottom-contact sockets is intended to map port pins 1–6 to main 6–1 respectively (VBUS, CC2, D+, D−, CC1, GND). Verify with continuity tests before applying power. Socket centres are only 7.2 mm apart. Select the ribbon and validate insertion depth, stiffeners, latch access and slack before freezing placement. Relocate the main socket if necessary.
 - The Port PCB routes the connector contacts only. The main boards include host CC pull-downs. PC_5V, LINK_5V and SYS_5V are deliberately separate. Add ESD protection, reverse-current isolation and current limiting. The inner USB-C transport and role detection are still undecided. Do not tie VBUS rails together or connect serial GPIO directly to USB data contacts. A computer plugged into either inner socket must be a design test case. Validate every cable combination and both orientations, including two hosts and an unpowered half. No firmware included.
 
 ## Checks and sources
-Checks/ contains error-level KiCad reports. Port has zero missing connections. Each half has 93. Single-ended design stubs that have no counterpart do not appear in that count. No signal-integrity, USB compliance, electrical or physical prototype tests have been performed. Review the project rules including 0.15 mm clearance, 0.18 mm copper-to-hole clearance and 0.25 mm via drills with your fabricator.
+Checks/ contains error-level KiCad reports. Port, Left and Right have zero unconnected items. The full main-board checks still flag library lookups, silkscreen clearance, connector mechanical pads and differences between schematic symbols and PCB footprints or fields. Single-ended design stubs that have no counterpart do not appear in that count. No signal-integrity, USB compliance, electrical or physical prototype tests have been performed. Review the project rules including 0.15 mm clearance, 0.18 mm copper-to-hole clearance and 0.25 mm via drills with your fabricator.
 
 Original grid extracted from lets_split/lets_split.kicad_pcb in https://github.com/climbalima/let-s-Split-v2 (License-V2.txt). Switch footprints replaced with standard MX plate-mount parts. Controller footprints and pin assignments adapted from Raspberry Pi Minimal R3 S1 https://datasheets.raspberrypi.com/rp2040/Minimal-KiCAD.zip (License-RPi.txt). The reference layout has been changed. Standard footprints from https://www.kicad.org/libraries/ under KiCad library terms.
 
